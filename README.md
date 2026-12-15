@@ -1,1 +1,0 @@
-# carlosgmiguel2024-coder.github.io
